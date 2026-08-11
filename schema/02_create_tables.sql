@@ -78,7 +78,7 @@ CREATE TABLE music.Subscriptions (
     EndDate         DATE NULL,
     -- Computed column: demonstrates derived/calculated columns in SQL Server
     IsActive AS (CASE WHEN EndDate IS NULL OR EndDate > CAST(GETDATE() AS DATE)
-                       THEN CAST(1 AS BIT) ELSE CAST(0 AS BIT) END) PERSISTED
+                       THEN CAST(1 AS BIT) ELSE CAST(0 AS BIT) END)
 );
 GO
 
