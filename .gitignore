@@ -1,0 +1,7 @@
+# Backup files generated during practice - don't commit large binary backups
+*.bak
+*.trn
+
+# OS/editor noise
+.DS_Store
+*.swp
